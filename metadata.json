@@ -1,0 +1,5 @@
+{
+  "name": "Enemy Bounce",
+  "description": "A fluid, combo-driven bounce experience where players chain jumps across enemies, maintaining momentum and rhythm in a visually dynamic environment.",
+  "requestFramePermissions": []
+}
